@@ -1,7 +1,7 @@
 //
 //  AdSetQDGAdapter.h
 //  AdSetQDGAdapter
-//  AdSetQDG（优优互联）渠道适配器
+//  AdSetQDG iOS 渠道适配器
 //
 
 #import <Foundation/Foundation.h>

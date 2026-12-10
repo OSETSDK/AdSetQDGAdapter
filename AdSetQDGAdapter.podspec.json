@@ -1,6 +1,6 @@
 {
   "name": "AdSetQDGAdapter",
-  "version": "2.0.2.4",
+  "version": "2.0.2.5",
   "summary": "AdSet广告对接适配器类",
   "description": "AdSetQDGAdapter 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。",
   "homepage": "https://github.com/OSETSDK/AdSetQDGAdapter",
@@ -16,7 +16,7 @@
   },
   "source": {
     "git": "https://github.com/OSETSDK/AdSetQDGAdapter.git",
-    "tag": "2.0.2.4"
+    "tag": "2.0.2.5"
   },
   "vendored_frameworks": "AdSetQDGAdapter.xcframework",
   "frameworks": [
